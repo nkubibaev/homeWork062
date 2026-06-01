@@ -10,11 +10,7 @@ const Contacts = () => {
         <>
             <Card elevation={6} sx={{ mb: 4 }}>
                 <CardContent>
-                    <Typography
-                        variant="h4"
-                        color="primary"
-                        sx={{mb: 2}}
-                    >
+                    <Typography variant="h4" sx={{ fontWeight: "bold", mb: 2, color: "#1565c0" }} >
                         Contact Us
                     </Typography>
                     <Typography sx={{ mb: 3 }}>
@@ -94,17 +90,22 @@ const Contacts = () => {
                 </CardContent>
             </Card>
 
-            <Typography
-                variant="h4"
-                color="primary"
-                sx={{ mb: 3 }}
-            >
+            <Typography variant="h4" sx={{ fontWeight: "bold", mb: 3, color: "#1565c0" }} >
                 Why Contact Us?
             </Typography>
 
             <Grid container spacing={3}>
                 <Grid size={{ xs: 12, md: 4 }}>
-                    <Card elevation={4}>
+                    <Card elevation={8}
+                          sx={{
+                              borderRadius: 4,
+                              background: "linear-gradient(135deg, #ffffff, #f5f9ff)",
+                              transition: "0.3s",
+                              "&:hover": {
+                                  transform: "translateY(-5px)",
+                                  boxShadow: 10,
+                              },
+                          }}>
                         <CardContent>
                             <Typography variant="h6" sx={{mb: 2}}>
                                 Fast Response
@@ -118,7 +119,16 @@ const Contacts = () => {
                 </Grid>
 
                 <Grid size={{ xs: 12, md: 4 }}>
-                    <Card elevation={4}>
+                    <Card elevation={8}
+                          sx={{
+                              borderRadius: 4,
+                              background: "linear-gradient(135deg, #ffffff, #f5f9ff)",
+                              transition: "0.3s",
+                              "&:hover": {
+                                  transform: "translateY(-5px)",
+                                  boxShadow: 10,
+                              },
+                          }}>
                         <CardContent>
                             <Typography variant="h6" sx={{mb: 2}}>
                                 Custom Tours
@@ -132,7 +142,16 @@ const Contacts = () => {
                 </Grid>
 
                 <Grid size={{ xs: 12, md: 4 }}>
-                    <Card elevation={4}>
+                    <Card elevation={8}
+                          sx={{
+                              borderRadius: 4,
+                              background: "linear-gradient(135deg, #ffffff, #f5f9ff)",
+                              transition: "0.3s",
+                              "&:hover": {
+                                  transform: "translateY(-5px)",
+                                  boxShadow: 10,
+                              },
+                          }}>
                         <CardContent>
                             <Typography variant="h6" sx={{mb: 2}}>
                                 Local Experts

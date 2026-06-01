@@ -31,9 +31,18 @@ const tours: TourType[] = [
 const Home = () => {
     return (
         <>
-            <Card elevation={6}>
+            <Card elevation={8}
+                  sx={{
+                      borderRadius: 4,
+                      background: "linear-gradient(135deg, #ffffff, #f5f9ff)",
+                      transition: "0.3s",
+                      "&:hover": {
+                          transform: "translateY(-5px)",
+                          boxShadow: 10,
+                      },
+                  }}>
                 <CardContent>
-                    <Typography variant="h3" gutterBottom color="primary">
+                    <Typography variant="h4" sx={{ fontWeight: "bold", mb: 2, color: "#1565c0" }}>
                         Welcome to KG Tours
                     </Typography>
                     <Typography variant="h6">
@@ -45,14 +54,24 @@ const Home = () => {
                     </Button>
                 </CardContent>
             </Card>
-            <Typography variant="h4"  color="primary" sx={{ mb: 3, mt: 5 }}>
+            <Typography variant="h4" sx={{ fontWeight: "bold", mb: 2, mt: 5, color: "#1565c0" }}>
                 Popular Tours
             </Typography>
 
             <Grid container spacing={3}>
                 {tours.map((tour) => (
                     <Grid size={{ xs: 12, md: 4 }} key={tour.id}>
-                        <Card elevation={4}>
+                        <Card elevation={8}
+                              sx={{
+                                  height: "100%",
+                                  borderRadius: 4,
+                                  transition: "0.3s",
+                                  "&:hover": {
+                                      transform: "scale(1.03)",
+                                      boxShadow: 12,
+                                  },
+                              }}
+                        >
                             <CardMedia
                                 component="img"
                                 height="220"

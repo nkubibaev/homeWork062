@@ -3,7 +3,11 @@ import { NavLink } from "react-router-dom";
 
 const Navbar = () => {
     return (
-        <AppBar position="static">
+        <AppBar position="static"
+                sx={{
+                    background:
+                        "linear-gradient(90deg, #1565c0, #42a5f5)",
+                }}>
             <Toolbar>
                 <Typography variant="h5" sx={{ flexGrow: 1, fontWeight: "bold" }}>
                     KG Tours

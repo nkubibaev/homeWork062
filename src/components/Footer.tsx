@@ -4,13 +4,12 @@ const Footer = () => {
     return (
         <Box
             sx={{
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "space-between",
-                backgroundColor: "#1976d2",
+                textAlign: "center",
+                py: 3,
+                background:
+                    "linear-gradient(90deg, #1565c0, #42a5f5)",
                 color: "white",
-                py: 2,
-                px: 5
+                mt: 5,
             }}
         >
             <Typography>
